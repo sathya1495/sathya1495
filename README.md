@@ -1,29 +1,31 @@
 # Hi, I'm Sathya 👋
 
-**Founder of [FixCodePro.com](https://fixcodepro.com) & [FixCarCodes.com](https://fixcarcodes.com)**
+**Founder of [FixHomeCosts.com](https://fixhomecosts.com), [FixCodePro.com](https://fixcodepro.com) & [FixCarCodes.com](https://fixcarcodes.com)**
 
-I build free, expert-reviewed troubleshooting tools that help people fix things themselves.
+I build free, data-driven tools that help people understand costs and fix things themselves.
 
 ## 🔧 My Projects
 
 | Project | What It Does |
 |---------|--------------|
+| [FixHomeCosts](https://fixhomecosts.com) | Home repair cost guides with BLS data, regional pricing for 384 metros |
 | [FixCodePro](https://fixcodepro.com) | Free appliance error code guides with interactive diagnostic flowcharts |
 | [FixCarCodes](https://fixcarcodes.com) | Free OBD-II DTC code guides with step-by-step diagnostic procedures |
-| [appliance-error-codes](https://github.com/sathya1495/appliance-error-codes) | Open-source JSON database of appliance error codes |
-| [obd2-dtc-database](https://github.com/sathya1495/obd2-dtc-database) | Open-source JSON database of OBD-II diagnostic trouble codes |
 
-## 📊 What I'm Working On
+## 📊 Open Data
 
-- 🏠 Expanding appliance coverage to 500+ error codes across 8 brands
-- 🚗 Building the most comprehensive free DTC diagnostic resource online
-- 📈 Open-sourcing repair data to help developers build better tools
+| Dataset | Records | Format |
+|---------|---------|--------|
+| [home-repair-cost-data](https://github.com/sathya1495/home-repair-cost-data) | 35 services | JSON, CSV |
+| [appliance-error-codes](https://github.com/sathya1495/appliance-error-codes) | 97 codes | JSON |
+| [obd2-dtc-database](https://github.com/sathya1495/obd2-dtc-database) | 60 codes | JSON |
 
 ## 🛠️ Tech Stack
 
 `Astro` `Python` `Cloudflare Pages` `GCP Cloud Run` `Groq` `Cerebras`
 
-## 📫 How to Reach Me
+## 📫 Links
 
-- 🌐 [fixcodepro.com](https://fixcodepro.com)
+- 🏠 [fixhomecosts.com](https://fixhomecosts.com)
+- 🔧 [fixcodepro.com](https://fixcodepro.com)
 - 🚗 [fixcarcodes.com](https://fixcarcodes.com)
